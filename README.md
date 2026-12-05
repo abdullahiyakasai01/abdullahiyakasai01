@@ -25,9 +25,9 @@ visitor@github:~$ cat ./about_me.txt
 
 ```
 Name       : Abdullahi Yakasai
-Role       : Graduate Software Engineer
+Role       : Software Engineer | AI & Machine Learning | AWS & Azure Certified
 Focus      : React · Next.js · Cloud (AWS/Azure)
-Status     : ACTIVELY SEEKING Software Engineering roles / internships  [██████████░░]
+Status     : ACTIVELY SEEKING OPPORTUNITIES [██████████░░]
 Collab     : OPEN — reach out anytime ✅
 ```
 
