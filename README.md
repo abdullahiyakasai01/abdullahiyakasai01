@@ -27,7 +27,7 @@ visitor@github:~$ cat ./about_me.txt
 Name       : Abdullahi Yakasai
 Role       : Software Engineer | AI & Machine Learning | AWS & Azure Certified
 Focus      : React · Next.js · Cloud (AWS/Azure)
-Status     : ACTIVELY SEEKING OPPORTUNITIES [██████████░░]
+Status     : ACTIVELY SEEKING OPPORTUNITIES 
 Collab     : OPEN — reach out anytime ✅
 ```
 
