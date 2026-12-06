@@ -31,7 +31,7 @@ Status     : ACTIVELY SEEKING OPPORTUNITIES
 Collab     : OPEN — reach out anytime ✅
 ```
 
-> Software Engineering graduate passionate about building modern, responsive, user-focused web applications — turning ideas into functional digital experiences while continuously sharpening front-end and cloud skills.
+> Software Engineer passionate about building modern, responsive, user-focused web applications — turning ideas into functional digital experiences while continuously sharpening AI and cloud skills.
 
 <br/>
 
