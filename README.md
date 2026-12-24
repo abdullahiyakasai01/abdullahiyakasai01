@@ -1,68 +1,57 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:6366f1,50:8b5cf6,100:06b6d4&height=230&section=header&text=Abdullahi%20Yakasai&fontSize=52&fontColor=8b5cf6&stroke=06b6d4&strokeWidth=1&animation=fadeIn&desc=Software%20Engineer%20%C2%B7%20AI%20%C2%B7%20Cloud&descSize=18&descAlignY=72" width="100%" alt="Abdullahi Yakasai, Software Engineer, AI and Cloud"/>
+# Abdullahi Yakasai
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2800&pause=900&color=8B5CF6&center=true&vCenter=true&width=700&lines=Building+AI+agents+%2B+automations;AWS+%2B+Azure+Certified;Open+to+opportunities+%26+collaboration" alt="Building AI agents and automations"/>
+**Software Engineer · AI Systems · Cloud**
 
-<a href="https://linkedin.com/in/abdullahi-ibrahim-yakasai"><img src="https://img.shields.io/badge/LinkedIn-6366f1?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:yaksagency@gmail.com"><img src="https://img.shields.io/badge/Email-8b5cf6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+Building AI agents, workflow automations, and full-stack applications that cut repetitive work and connect business tools.
 
-</div>
-
-## ✨ About me
-
-I'm a Software Engineer focused on AI and machine learning. I build AI automations, AI agents and voice assistants, AI-powered applications and custom API integrations that cut repetitive work and connect business tools.
-
-💼 Software Engineering Intern, FlexiSAF<br/>
-🟢 Open to Software Engineering, AI/ML and Cloud opportunities
-
-## 🛠️ Toolbox
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=py,ts,js,java,html,css,react,nextjs,tailwind,redux&perline=10" alt="Python, TypeScript, JavaScript, Java, HTML, CSS, React, Next.js, Tailwind, Redux"/>
-
-<img src="https://skillicons.dev/icons?i=pytorch,sklearn,aws,azure,vercel,supabase,postgres,docker,git,github&perline=10" alt="PyTorch, scikit-learn, AWS, Azure, Vercel, Supabase, PostgreSQL, Docker, Git, GitHub"/>
-
-`Hugging Face` `LLM APIs` `RAG` `Embeddings` `AI Agents` `Retell AI` `n8n` `Make` `Zapier` `Webhooks` `REST APIs`
+<a href="https://linkedin.com/in/abdullahi-ibrahim-yakasai"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:yaksagency@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://github.com/abdullahiyakasai01"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
 
 </div>
 
-## ☁️ Certifications
+<br/>
 
-<div align="center">
-
-<a href="https://www.credly.com/badges/b8ecc4f3-b213-4709-b682-0fae0b1e44f4/linked_in_profile"><img src="https://img.shields.io/badge/AWS_Certified_Cloud_Practitioner-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Certified Cloud Practitioner"/></a>
-<a href="https://learn.microsoft.com/en-gb/users/AbdullahiIbrahimYakasai-1495/credentials/B49DF720C3CD74FF?ref=https%3a%2f%2fwww.linkedin.com%2f"><img src="https://img.shields.io/badge/Azure_Fundamentals_AZ--900-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Azure Fundamentals"/></a>
-
-</div>
-
-## 🚀 Featured project
+### Featured Work
 
 <table>
-<tr>
-<td width="100%">
-
-### 🧠 [NoteFlow](https://github.com/abdullahiyakasai01/noteflow)
-
-An AI-powered student study platform bringing documents, an interactive canvas and AI assistance into one app.
-
-`Next.js` `TypeScript` `Supabase` `Hugging Face`
-
-</td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/abdullahiyakasai01/noteflow"><strong>🧠 NoteFlow</strong></a><br/>
+      AI-powered student study platform combining PDF management, an interactive canvas, and AI-assisted summarization in one app.<br/><br/>
+      <sub><code>Next.js</code> · <code>TypeScript</code> · <code>Supabase</code> · <code>Hugging Face</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/abdullahiyakasai01/ledger"><strong>💳 Ledger</strong></a><br/>
+      Personal finance web application with category budgeting, transaction filtering, and interactive data visualization.<br/><br/>
+      <sub><code>React</code> · <code>Redux Toolkit</code> · <code>Recharts</code></sub>
+    </td>
+  </tr>
 </table>
 
-## 🎯 Now
+### Technical Stack
 
-- Building practical AI agents and automations
-- Shipping NoteFlow
-- Contributing to open-source projects
+| Domain | Technologies |
+| :--- | :--- |
+| **Languages & Frontend** | `Python` `TypeScript` `JavaScript` `Java` `React` `Next.js` `Tailwind CSS` `Redux` |
+| **AI & Automation** | `PyTorch` `scikit-learn` `Hugging Face` `LLM APIs` `RAG` `Embeddings` `Retell AI` `n8n` `Make` `Zapier` |
+| **Cloud & Infrastructure** | `AWS` `Azure` `Supabase` `PostgreSQL` `Docker` `Vercel` `Git` `REST APIs` `Webhooks` |
+
+### Certifications
+
+- **[AWS Certified Cloud Practitioner](https://www.credly.com/badges/b8ecc4f3-b213-4709-b682-0fae0b1e44f4/linked_in_profile)** — Amazon Web Services
+- **[Microsoft Certified: Azure Fundamentals (AZ-900)](https://learn.microsoft.com/en-gb/users/AbdullahiIbrahimYakasai-1495/credentials/B49DF720C3CD74FF?ref=https%3a%2f%2fwww.linkedin.com%2f)** — Microsoft
+
+### Currently
+
+- Building production AI agents, RAG pipelines, and workflow automations
+- Shipping **NoteFlow** and open-source tools
+- Open to **Software Engineering, AI/ML, and Cloud** opportunities
+
+<br/>
 
 <div align="center">
-
-**Let's build something great together.**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:8b5cf6,100:06b6d4&height=110&section=footer" width="100%" alt=""/>
-
+  <img src="https://github-readme-stats.vercel.app/api?username=abdullahiyakasai01&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" height="150"/>
 </div>
